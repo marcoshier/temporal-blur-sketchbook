@@ -16,9 +16,11 @@ dependencies {
     runtimeOnly(openrndr.gl3)
     implementation(openrndr.dialogs)
     implementation(openrndr.orextensions)
+    implementation(orx.temporal.blur)
 
     implementation(orx.bundles.basic)
     implementation(orx.olive)
+    implementation(orx.gui)
 
     implementation(libs.kotlinx.coroutines.core)
     implementation(libs.kotlinx.serialization.core)
